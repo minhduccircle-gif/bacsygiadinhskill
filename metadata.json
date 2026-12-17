@@ -1,0 +1,6 @@
+{
+  "name": "Cẩm nang Gemini Y khoa & Hệ vi sinh",
+  "description": "Cẩm nang trực quan cài đặt Trợ lý Bác sĩ Gia đình & Hệ vi sinh trên Google Gemini với mô phỏng giao diện tương tác, System Prompt 8 mục và mẫu hồ sơ sức khỏe.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
